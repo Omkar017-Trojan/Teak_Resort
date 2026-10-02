@@ -1,0 +1,17 @@
+export { Navbar } from "./Navbar";
+export { HeroSection } from "./HeroSection";
+export { TrustStrip } from "./TrustStrip";
+export { AboutSection } from "./AboutSection";
+export { AmenitiesSection } from "./AmenitiesSection";
+export { StatsBand } from "./StatsBand";
+export { AccommodationSection } from "./AccommodationSection";
+export { ExperiencesSection } from "./ExperiencesSection";
+export { GallerySection } from "./GallerySection";
+export { VideoSection } from "./VideoSection";
+export { PackagesSection } from "./PackagesSection";
+export { ReviewsSection } from "./ReviewsSection";
+export { LocationSection } from "./LocationSection";
+export { FaqSection } from "./FaqSection";
+export { ContactSection } from "./ContactSection";
+export { Footer } from "./Footer";
+export { BackToTop } from "./BackToTop";

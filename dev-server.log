@@ -1,0 +1,21 @@
+
+> teak-resort@0.1.0 dev
+> next dev
+
+▲ Next.js 16.3.8 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.103:3000
+✓ Ready in 628ms
+✓ Running next.config.ts took 53ms
+
+ GET / 200 in 2.9s (next.js: 2.7s, application-code: 241ms)
+ GET / 200 in 87ms (next.js: 11ms, application-code: 76ms)
+ GET / 200 in 205ms (next.js: 11ms, application-code: 194ms)
+ GET /family-room-1.jpg 404 in 1249ms (next.js: 889ms, application-code: 359ms)
+⨯ The requested resource isn't a valid image for /family-room-1.jpg received null
+ GET /cottage-1.jpg 404 in 1275ms (next.js: 921ms, application-code: 355ms)
+⨯ The requested resource isn't a valid image for /cottage-1.jpg received null
+ GET /villa-1.jpg 404 in 1258ms (next.js: 914ms, application-code: 344ms)
+⨯ The requested resource isn't a valid image for /villa-1.jpg received null
+ GET /suite-1.jpg 404 in 1272ms (next.js: 937ms, application-code: 336ms)
+⨯ The requested resource isn't a valid image for /suite-1.jpg received null

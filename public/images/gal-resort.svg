@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs><linearGradient id="skyg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d3f3e0"/><stop offset="1" stop-color="#eefaf1"/>
+    </linearGradient></defs>
+  <rect width="800" height="500" fill="url(#skyg1)"/>
+  <circle cx="655" cy="95" r="42" fill="#fdf6c9" opacity="0.95"/>
+  <path d="M0 260 Q140 170 300 235 T620 215 T800 250 V500 H0 Z" fill="#7fd8a0"/>
+  <path d="M0 330 Q180 255 380 315 T800 300 V500 H0 Z" fill="#3fb96a"/>
+  <!-- teak trees -->
+  <g fill="#0f5c2f">
+    <rect x="96" y="288" width="10" height="52" rx="4"/>
+    <ellipse cx="101" cy="278" rx="46" ry="34"/>
+    <rect x="700" y="300" width="10" height="48" rx="4"/>
+    <ellipse cx="705" cy="288" rx="40" ry="30"/>
+  </g>
+  <g fill="#16a34a">
+    <ellipse cx="101" cy="266" rx="34" ry="24"/>
+    <ellipse cx="705" cy="278" rx="30" ry="21"/>
+  </g>
+  <!-- cottage -->
+  <g>
+    <rect x="330" y="252" width="150" height="86" rx="8" fill="#f7f3e8"/>
+    <path d="M318 256 L405 200 L492 256 Z" fill="#14532d"/>
+    <rect x="356" y="278" width="34" height="34" rx="4" fill="#86efac"/>
+    <rect x="424" y="278" width="34" height="50" rx="4" fill="#166534"/>
+    <rect x="392" y="316" width="26" height="22" rx="3" fill="#a16207"/>
+  </g>
+  <rect x="0" y="334" width="800" height="166" fill="#2e9e54"/>
+  <path d="M0 334 Q200 316 420 336 T800 330 V360 H0 Z" fill="#24914a" opacity="0.7"/>
+  <g>
+    <rect x="150" y="392" width="250" height="74" rx="24" fill="#dbeafe"/>
+    <rect x="158" y="400" width="234" height="58" rx="19" fill="#38bdf8"/>
+    <path d="M175 424 q20 -9 40 0 t40 0 t40 0 t40 0 t40 0" stroke="#e0f2fe" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <rect x="430" y="404" width="66" height="14" rx="7" fill="#f8fafc"/>
+    <rect x="436" y="418" width="8" height="24" rx="4" fill="#94a3b8"/>
+    <rect x="482" y="418" width="8" height="24" rx="4" fill="#94a3b8"/>
+  </g>
+  
+    <g>
+      <rect x="28" y="428" width="96.4" height="44" rx="22" fill="rgba(8,53,30,0.62)"/>
+      <text x="50" y="456" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" fill="#ffffff">Teak Resort &#183; Resort</text>
+    </g>
+</svg>
